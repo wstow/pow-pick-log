@@ -10,5 +10,5 @@ Revealed so far: week 1 (2775), week 2 (2765), week 3 (2760), week 4 (2747), wee
 Admin pick changes published: 0 (see `admin-changes.csv` —
 every admin override of a pick slot, listed once the teams involved have kicked off).
 
-Audit-chain head (the app's internal tamper-evident change log): `85ef67bca6f0013115168c91506240e8ea389dfab1f02e8bcb74027e00c89513`
-(event #32064).
+Audit-chain head (the app's internal tamper-evident change log): `789c5b9515588505f1a4a8a5bc1f41e05204193f4d1d84154b70524e5a66e55d`
+(event #32069).

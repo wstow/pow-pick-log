@@ -95,6 +95,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 2,NJV 2,12A,MIN,2026-11-28T13:51:55Z
 2,Vodka Sota 2,12A,NYG,2026-11-28T22:47:10Z
 2,James @Oakside 2,12B,MIA,2026-09-08T20:47:00Z
+2,Jimmy McNeil 2,12B,LAC,2026-11-25T19:02:10Z
 2,Mitch's Maniacs 2,12B,NYG,2026-11-23T14:55:17Z
 2,The Lock of the Week 2,12B,NYG,2026-11-18T15:13:33Z
 2,Meg Camp 2,12B,HOU,2026-11-20T03:06:45Z
@@ -117,6 +118,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 2,Liamo 2,12B,NYG,2026-11-26T20:11:35Z
 3,3Strangedays 3,12A,LAR,2026-10-22T23:44:37Z
 3,Number 9 3,12A,NYG,2026-11-18T02:30:11Z
+3,Swarner 3,12A,LAC,2026-11-24T17:01:44Z
 3,Neums 3,12A,NYG,2026-11-22T22:41:18Z
 3,Benbewinning 3,12A,NYG,2026-11-23T01:10:48Z
 3,CGully 3,12A,MIN,2026-11-23T01:33:26Z
@@ -130,6 +132,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 3,orthogonal 3,12A,NYG,2026-11-25T10:35:59Z
 3,DirtyBird 3,12A,NYG,2026-11-25T15:38:58Z
 3,Skooter 3,12A,MIN,2026-11-29T05:26:41Z
+3,Yosemite Sam 3,12A,LAC,2026-11-29T19:33:38Z
 3,James @Oakside 3,12B,MIA,2026-09-08T20:47:12Z
 3,Skooter 3,12B,NYG,2026-11-25T18:54:31Z
 3,Number 9 3,12B,MIA,2026-11-18T02:30:17Z
@@ -145,6 +148,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 3,DirtyBird 3,12B,NYJ,2026-11-25T15:39:02Z
 3,BERP 3,12B,DEN,2026-11-25T20:06:56Z
 4,ThisIsTheYear 4,12A,CIN,2026-11-18T22:51:09Z
+4,QueenJoanie 4,12A,NE,2026-11-14T04:23:12Z
 4,Unregulated 4,12A,MIN,2026-11-20T19:37:13Z
 4,Mal 4,12A,DAL,2026-11-22T23:16:55Z
 4,Chronos 4,12A,GB,2026-11-25T05:03:11Z
@@ -165,6 +169,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 4,bprochaska 4,12B,NYG,2026-11-24T16:12:18Z
 4,Dobolicious 4,12B,MIN,2026-11-24T22:04:26Z
 4,Kory Isley 4,12B,NYG,2026-11-25T01:14:54Z
+4,MrOct20 4,12B,LAC,2026-11-25T02:02:35Z
 4,X-Ray 4,12B,HOU,2026-11-25T13:27:30Z
 4,MikeM 4,12B,NYJ,2026-11-29T15:55:15Z
 4,BillsMafiaJA17 4,12B,NYG,2026-11-25T17:01:54Z
@@ -198,6 +203,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 6,Tolly 6,12A,CIN,2026-11-24T13:44:01Z
 6,BigCat#30 - 6,12A,NYG,2026-11-24T17:11:08Z
 6,Merril Hoge 6,12A,NYG,2026-11-25T10:35:40Z
+6,One Pump Love & Dump 6,12B,NE,2026-10-27T15:21:04Z
 6,AndrewL 6,12B,DAL,2026-11-16T14:12:51Z
 6,Chronos 6,12B,MIN,2026-11-29T14:16:36Z
 6,RabidGophers 6,12B,NYG,2026-11-23T17:14:34Z
@@ -272,6 +278,7 @@ entry_number,entry_name,slot,team,submitted_at_utc
 18,One Pump Love & Dump 18,12A,DET,2026-11-25T17:02:49Z
 18,Homeslice 18,12A,DAL,2026-11-25T17:47:31Z
 18,orthogonal 18,12B,NYJ,2026-11-25T10:35:54Z
+18,One Pump Love & Dump 18,12B,LAC,2026-11-25T17:02:38Z
 18,Homeslice 18,12B,NYG,2026-11-27T19:31:06Z
 19,Tolly 19,12A,DAL,2026-11-24T13:44:01Z
 19,X-Ray 19,12A,NYJ,2026-11-29T15:32:25Z

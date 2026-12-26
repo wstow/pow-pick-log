@@ -6,9 +6,9 @@ server at each score sync; nothing is ever hand-edited. Because this history is 
 and content-addressed, a pick cannot be quietly changed after its kickoff — by anyone,
 the commissioner included — without contradicting this record.
 
-Revealed so far: week 1 (2775), week 2 (2765), week 3 (2760), week 4 (2747), week 5 (2524), week 6 (2131), week 7 (3131), week 8 (1359), week 9 (1071), week 10 (1027), week 11 (711), week 12 (500), week 13 (344), week 14 (235), week 15 (165), week 16 (3).
+Revealed so far: week 1 (2775), week 2 (2765), week 3 (2760), week 4 (2747), week 5 (2524), week 6 (2131), week 7 (3131), week 8 (1359), week 9 (1071), week 10 (1027), week 11 (711), week 12 (500), week 13 (344), week 14 (235), week 15 (165), week 16 (5).
 Admin pick changes published: 0 (see `admin-changes.csv` —
 every admin override of a pick slot, listed once the teams involved have kicked off).
 
-Audit-chain head (the app's internal tamper-evident change log): `8f8f88e845d47bf696dcc4905db096814b5094afa1d93e6ba87c98d3076da2e6`
-(event #33769).
+Audit-chain head (the app's internal tamper-evident change log): `44b26c18ab1d842dd445a6f484b2d192e5c66465d7015e843ba5b751ae582f22`
+(event #33770).

@@ -24,6 +24,23 @@ shows exactly which picks were public at each point. The same rule applies to ad
 changes — one is listed only once the teams involved have kicked off. Unrevealed picks
 stay secret, exactly as in the pool itself.
 
+## Bowl Pool
+
+The Bowl Pool's picks are published here too, under `seasons/<year>/bowl/`:
+
+- `YYYY-MM-DD.csv` — regular bowls, one file per game day (US Central): entry, game, team,
+  and the timestamp the pick was submitted. Each game's picks are added once it kicks off.
+- `playoff.csv` — every College Football Playoff pick. The whole bracket locks when the
+  first playoff game kicks off, so all rounds are published together.
+- `tiebreakers.csv` — each entry's championship total-points guess, revealed at that same
+  moment.
+- `HEAD.md` — a summary page with pick counts.
+
+Bowl Pool publishing began on January 1, 2027. Picks for 2026-season games that had already
+locked by then, including the playoff bracket, were added that day rather than at kickoff.
+For those, this log shows that nothing has changed since January 1, 2027; it can't speak to
+the time before that. Later games are published as they kick off.
+
 ## Why this exists
 
 Survivor pools live and die on trust that nobody quietly changed a pick after the games
